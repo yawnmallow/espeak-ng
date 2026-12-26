@@ -295,8 +295,9 @@ r     p) ay         EI
         coat (_    _^_EN
      _) code       ko:t
      _) computer(@P   kOmpj'u:t3
-     _) compu (te  kOmpj'u:
-     @) compu (te  kOmpj,u:   // Heimcomputer
+     _) compu (t   kOmpj'u:
+     _) compu (tus kOmp'u:
+     @) compu (t   kOmpj,u:   // Heimcomputer
      _) cow        _^_EN
         crew       _^_EN
         cup        _^_EN
@@ -364,6 +365,7 @@ r     p) ay         EI
       e) chs (e     ks     // Echse, Wechsel, drechseln
      pe) ch (ser    C      // Pechserie
       e) chs (ig    ks     // flechsig
+    _fe) chs        ks     // Fechser
     dre) chs        ks     // Drechsler
      se) chs        ks     // sechs
      te) chs (_     ks     // Fintechs
@@ -554,6 +556,8 @@ r     p) ay         EI
      &) estes (_S5 @st@s
 
      &) en (@      E2n       // [E2] can reduce to [@]
+     @) entiell    Entsj'El  // potentiell
+     @) enziell    Entsj'El  // potenziell
   //      &) er (C@       E2r
      &) el (@      E2l
      m) e (nt      E
