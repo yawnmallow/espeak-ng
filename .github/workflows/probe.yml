@@ -1,0 +1,33 @@
+name: Probe German words
+on:
+  push:
+    branches: [ 'probe/**' ]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 3
+      - name: Build
+        run: |
+          cmake -Bbuild -DCMAKE_BUILD_TYPE=Release -DUSE_MBROLA=OFF -DUSE_LIBSONIC=OFF -DUSE_LIBPCAUDIO=OFF > cmake.log 2>&1 || { tail -40 cmake.log; exit 1; }
+          cmake --build build -j4 > build.log 2>&1 || { tail -40 build.log; exit 1; }
+          cmake --build build -j4 --target data > data.log 2>&1 || { tail -40 data.log; exit 1; }
+      - name: Words after the change
+        run: sh probe/run.sh after.tsv
+      - name: Project tests
+        run: |
+          cmake --build build -j4 --target tests > tests.log 2>&1 || { tail -40 tests.log; exit 1; }
+          ctest --test-dir build -j4 --output-on-failure 2>&1 | tail -60
+      - name: Words before the change
+        if: always()
+        run: |
+          mkdir old && cp dictsource/de_* old/ && git show origin/base:dictsource/de_list > old/de_list 2>/dev/null || git show HEAD~2:dictsource/de_list > old/de_list
+          (cd old && ESPEAK_DATA_PATH="$PWD/../build" ../build/src/espeak-ng --compile=de)
+          sh probe/run.sh before.tsv
+          echo "word | before | after | ipa after"
+          paste before.tsv after.tsv | awk -F'\t' '{printf "%s %s | %s | %s | %s\n", ($2==$5?"=":"*"), $1, $2, $5, $6}'
