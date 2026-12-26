@@ -159,7 +159,6 @@ ÿ	ÿ	// y + U+0308 = U+00FF
      _) air        _^_EN
      m) air (_     aI3
         ai (sch    A:I
-     @) a (ingenieur+ A:   // Klimaingenieur
     tr) ain        En
         air (_     E:r
         akqu       %akv
@@ -289,6 +288,9 @@ r     p) ay         EI
         coat (_    _^_EN
      _) code       ko:t
      _) computer(@P   kOmpj'u:t3
+     _) compu (t   kOmpj'u:   // Computern
+     @) compu (t   kOmpj,u:   // Heimcomputer
+     _) compu (tus kOmp'u:
      _) cow        _^_EN
         crew       _^_EN
         cup        _^_EN
@@ -548,18 +550,6 @@ r     p) ay         EI
     @@) eum (_     =e:Um
      _) eur (op    %OYr
      @) eur (_     'Y:r
-     @) eur (in_   'Y:r    // Friseurin
-     @) eur (inn   'Y:r
-     @) eur (K     'Y:r    // Amateurfunk, Friseursalon
-  past) eur (is    Y:r     // pasteurisieren
-   voy) eur (is    Y:r     // Voyeurismus
- abent) eur        OYr     // Abenteurerin
- calcin) eur (in   OYr
-     @) e (urkund+ @       // Sterbeurkunde
-     @) e (urlaub+ @       // Badeurlaub
-     @) e (ursach+ @
-     @) e (urteil+ @       // Fehlbeurteilung
-     @) e (ingenieur+ @    // Softwareingenieur
         euse (_    'Y:z@
         eusen (_   'Y:z@n
   schl) eu (s      OY
@@ -756,8 +746,6 @@ r     p) ay         EI
      &) im (o_     =i:m
      r) i (na_     'i:
      _) in (k      %In
-     _) ingenieur  IndZ@nj'Y:r
-     @) ingenieur  IndZ@nj,Y:r  // Bauingenieur
      _) inter      Int@r
      &) in (_      i2n
      l) in (_      'i:n
@@ -1463,7 +1451,6 @@ formal) ie         =I@
         wetter	vEt3
      _) wieder (@P6 vi:d3
         willkommen	v%IlkOm@n
-ingenieur) wissen  v,Is@n
      _) wo (hin    v%o:
      _) wovor      vo:f'o:r
      _) wohl (@P4  v'o:l

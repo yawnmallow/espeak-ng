@@ -52,7 +52,7 @@ jobs:
       - name: All words with the patterns
         if: always()
         run: |
-          grep -iE 'chs|eur|tiell|tial|computer|initi|cchi|kolleté' all-before.tsv | awk -F'\t' '{printf "PAT %s\t%s\n", $1, $2}'
+          grep -iE 'comput|chs|eur|tiell|tial|computer|initi|cchi|kolleté' all-before.tsv | awk -F'\t' '{printf "PAT %s\t%s\n", $1, $2}'
       - uses: actions/upload-artifact@v4
         if: always()
         with:
