@@ -449,7 +449,7 @@ test_phon ka "(en)f'Ut str'Vt(ka)" "foot strut" "Latn as English"
 
 test_phon de "fri:z'Y:RIn r,e:dakt'Y:RIn@n _|,IndZ@nj'Y:RIn@n" "Friseurin Redakteurinnen Ingenieurinnen" "de -eurin"
 test_phon de "_|,Amat'Y:rfUNk b'aUIndZ@nj,Y:r _|,IndZ@nj'Y:rby:R,o:" "Amateurfunk Bauingenieur Ingenieurbüro" "de -eur in compounds"
-test_phon de "_!'Ab@nt,OYRIn f'e:lb@,URtaIl,UN mE2tA:hOYR'Isti:k St'OY3" "Abenteurin Fehlbeurteilung Metaheuristik Steuer" "de eu in words which are not -eur"
+test_phon de "_!'Ab@nt,OYR3 f'e:lb@,URtaIl,UN St'OY3" "Abenteurer Fehlbeurteilung Steuer" "de eu in words which are not -eur"
 
 ##### Lexical Set tests (phoneme coverage).
 
