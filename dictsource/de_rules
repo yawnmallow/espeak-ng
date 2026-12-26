@@ -153,6 +153,8 @@ ÿ	ÿ	// y + U+0308 = U+00FF
         a (isier   a
      _) achs (@P4  'aks
      _) achs (el   'aks
+     _) achse (_   aks@
+     _) achsen     aks@n
      j) ag (d      A:k
         age (_$w_alt  'A:Z@
         age (n_$p_alt  'A:Z@
@@ -189,6 +191,7 @@ ÿ	ÿ	// y + U+0308 = U+00FF
     @l) ar (_      'A:r
     @t) ar (_      'A:r
         a (rch_    'A:
+  schn) a (rch     a       // schnarchst
      @) at (_      'A:t
      @) atisch (_S6 'A:tIS
      @) atisieren (_S9 A:ti:z'i:r@n
@@ -304,7 +307,6 @@ r     p) ay         EI
      a) ch         x
      o) ch         x
      u) ch         x
-    fu) ch (s      k
     äu) ch         C
     eu) ch         C
      C) chen (_S4  C@n
@@ -312,8 +314,73 @@ r     p) ay         EI
      e) chen (_    C@n
      ü) chen (_    C@n
 
-        chs        ks
-     ei) chs (_	Cs
+
+     // "chs" is [ks] only in the following stems (also "achs" in .group a and "sachse" in .group s),
+     // otherwise it is "ch" + "s".
+     // -e and -en are included here, or they would be removed as a suffix first
+      A) chse (_    ks@    // Drehachse, Eidechse, Buchse
+      A) chsen (_   ks@n
+      a) chs (ig    ks     // zweiachsig
+      a) ch (sign+  x      // Dachsignal
+   dera) chs        ks     // Vorderachsantrieb
+    _da) chs (_$noprefix ks  // Dachs, but Vordachs
+    _da) chs (b     ks     // Dachsbau
+    _da) chs (h     ks     // Dachshund
+ frechda) chs       ks
+     dä) chs        ks     // Dächsin
+     la) chs (_     ks     // Seelachs, Flachs
+    lla) ch (s_     x      // Wallachs
+    rla) ch (s_     x      // Gerlachs
+  herla) chs (_     ks     // Räucherlachs
+    _la) chs        ks     // Lachsfilet
+    _la) ch (st_    x      // lachst
+    _la) ch (sch    x
+    _la) ch (salv   x
+    _la) ch (sack   x
+   _fla) chs (b     ks     // flachsblond
+   _fla) chs (f     ks     // Flachsfaser
+    flä) chs        ks     // flächsern
+    _sa) chs (_     ks     // Sachs
+     sä) chs        ks     // sächsisch
+     wa) chs        ks     // Wachs, wachsen
+     wa) ch (sam    x      // wachsam
+     wa) ch (saal   x
+     wa) ch (sch    x      // Wachschutz
+     wa) ch (sein   x
+     wa) ch (sold   x
+     wa) ch (sst    k      // Wachsstock
+     wa) ch (st     x      // aufwachst, Wachstation
+     wa) chs (tuch  ks
+     wa) chs (tüch  ks
+  schwa) ch (s      x      // schwachsinnig
+     wä) chs        ks     // wächst, Gewächs
+      e) chs (e     ks     // Echse, Wechsel, drechseln
+     pe) ch (ser    C      // Pechserie
+      e) chs (ig    ks     // flechsig
+    _fe) chs        ks     // Fechser
+    dre) chs        ks     // Drechsler
+     se) chs        ks     // sechs
+     te) chs (_     ks     // Fintechs
+     we) chs        ks     // wechsle
+    dei) chs (el    ks     // Deichsel
+    dei) chs (l     ks
+    wei) chs (el    ks     // Weichsel
+    _wi) chs        ks     // wichsen
+     _o) chs        ks     // Ochse
+     _ö) chs        ks     // Öchsle
+    _oe) chs        ks     // Oechsle
+    _bu) chs (b     ks     // Buchsbaum
+    _bu) chsen (K   ks@n   // Buchsenstecker
+    _bu) ch (sendun++ x    // Buchsendung
+     fu) chs        ks     // Fuchs
+    _lu) chs        ks     // Luchs
+     wu) chs        ks     // Wuchs
+     wu) ch (sst    k      // Nachwuchsstar
+      ü) chs        ks     // Büchse, Füchse, Auswüchse
+    // the linking "s" stays voiceless before a vowel, and is not [S] before "p"
+    rei) chs (A     Cs     // Reichsadler, Bereichsärzte
+    rei) chs (p     Cs     // Reichspräsident
+
         chance     SA~s@
         chara (kt  k%ara
      _) ch (ic     S
@@ -478,10 +545,6 @@ r     p) ay         EI
      &) estes (_S5 @st@s
 
      &) en (@      E2n       // [E2] can reduce to [@]
-     @) entiell (_ Entsj'El  // potentiell
-     @) enziell (_ Entsj'El  // potenziell
-     @) en (tial   En        // tangential
-     @) en (zial   En        // Potenzial
   //      &) er (C@       E2r
      &) el (@      E2l
      m) e (nt      E
@@ -1160,6 +1223,7 @@ formal) ie         =I@
         stein (_	StaIn
         st (ö      St
         st (rich   St
+  höch) st (r      st        // höchstrichterlich
         st (ü      St
         st (uf	St
         st (uh     St
@@ -1275,14 +1339,6 @@ formal) ie         =I@
         the (era   te:
      _) tief (@P4  t'i:f
      @) tient (_   tsj'Ent
-    pa) tient      tsj'Ent    // Patientin, Patientenakte
-   quo) tient      tsj'Ent    // Quotientenregel
-     @) tiell (_   tsj'El     // partiell, but Blattstiellänge
-     @) t (ial     ts         // Potential
-     s) t (ial     t          // ostial
-   mul) t (ial     t          // multiallergen
-   ini) t (ia      ts         // Initiative
-   ini) t (ii      ts         // initiieren
      @) tion       tsj,o:n
      @) tion (_    tsj'o:n
      _) trail      _^_EN
@@ -1342,6 +1398,7 @@ formal) ie         =I@
 
    rep) u (bl      u:
      s) u (ch      u:
+     w) u (chs     u:      // Wuchs
      &) uela (_    u:,e:la
      @) uerisch (_ 'u:rIS
      _) ultra (@P5 ,Ultra
