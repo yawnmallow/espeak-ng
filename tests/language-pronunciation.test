@@ -416,7 +416,7 @@ m,O6j_| k,O1n_| N'y@2j_| d_'e2w_| d_,y@6c_| t['a:6w_| hw'a:3_| _b'a:1n_| tS,O1_|
 ##### German loanwords.
 
 test_phon de "tsUk'i:ni: nj'Oki: tSab'atA: brUsk'EtA: k,apUtS'i:no:" "Zucchini Gnocchi Ciabatta Bruschetta Cappuccino" "de Italian loanwords"
-test_phon de "r,eZIs'Y:r reZ'i: re:g'i:R@n d,ekOlt'e:" "Regisseur Regie regieren Dekolleté" "de French loanwords"
+test_phon de "r,eZIs'Y:r reZ'i: reZ'i:m re:g'i:R@n d,ekOlt'e:" "Regisseur Regie Regime regieren Dekolleté" "de French loanwords"
 
 ##### Devanagari vowel signs (matras) read on their own, for example while typing.
 
