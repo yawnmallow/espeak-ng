@@ -29,6 +29,10 @@
 // Minutes
 .L06 0 1 2 3 4 5
 
+// stems with "chs" as [ks], L09 only at the start of a word
+.L08 de dre dä fe fle flä se sä we wi wä ü
+.L09 oe e ö
+
 // This file is UTF-8 encoded
 
 // Normalize Unicode Latin-1 Supplement.
@@ -153,8 +157,6 @@ ÿ	ÿ	// y + U+0308 = U+00FF
         a (isier   a
      _) achs (@P4  'aks
      _) achs (el   'aks
-     _) achse (_   aks@
-     _) achsen     aks@n
      j) ag (d      A:k
         age (_$w_alt  'A:Z@
         age (n_$p_alt  'A:Z@
@@ -191,7 +193,7 @@ ÿ	ÿ	// y + U+0308 = U+00FF
     @l) ar (_      'A:r
     @t) ar (_      'A:r
         a (rch_    'A:
-  schn) a (rch     a       // schnarchst
+  schn) a (r       a       // schnarchen, schnarchst
      @) at (_      'A:t
      @) atisch (_S6 'A:tIS
      @) atisieren (_S9 A:ti:z'i:r@n
@@ -307,6 +309,7 @@ r     p) ay         EI
      a) ch         x
      o) ch         x
      u) ch         x
+    fu) ch (s      k
     äu) ch         C
     eu) ch         C
      C) chen (_S4  C@n
@@ -315,71 +318,23 @@ r     p) ay         EI
      ü) chen (_    C@n
 
 
-     // "chs" is [ks] only in the following stems (also "achs" in .group a and "sachse" in .group s),
-     // otherwise it is "ch" + "s".
-     // -e and -en are included here, or they would be removed as a suffix first
-      A) chse (_    ks@    // Drehachse, Eidechse, Buchse
-      A) chsen (_   ks@n
-      a) chs (ig    ks     // zweiachsig
-      a) ch (sign+  x      // Dachsignal
-   dera) chs        ks     // Vorderachsantrieb
-    _da) chs (_$noprefix ks  // Dachs, but Vordachs
-    _da) chs (b     ks     // Dachsbau
-    _da) chs (h     ks     // Dachshund
- frechda) chs       ks
-     dä) chs        ks     // Dächsin
-     la) chs (_     ks     // Seelachs, Flachs
-    lla) ch (s_     x      // Wallachs
-    rla) ch (s_     x      // Gerlachs
-  herla) chs (_     ks     // Räucherlachs
-    _la) chs        ks     // Lachsfilet
-    _la) ch (st_    x      // lachst
-    _la) ch (sch    x
-    _la) ch (salv   x
-    _la) ch (sack   x
-   _fla) chs (b     ks     // flachsblond
-   _fla) chs (f     ks     // Flachsfaser
-    flä) chs        ks     // flächsern
-    _sa) chs (_     ks     // Sachs
-     sä) chs        ks     // sächsisch
-     wa) chs        ks     // Wachs, wachsen
-     wa) ch (sam    x      // wachsam
-     wa) ch (saal   x
-     wa) ch (sch    x      // Wachschutz
-     wa) ch (sein   x
-     wa) ch (sold   x
-     wa) ch (sst    k      // Wachsstock
-     wa) ch (st     x      // aufwachst, Wachstation
-     wa) chs (tuch  ks
-     wa) chs (tüch  ks
-  schwa) ch (s      x      // schwachsinnig
-     wä) chs        ks     // wächst, Gewächs
-      e) chs (e     ks     // Echse, Wechsel, drechseln
-     pe) ch (ser    C      // Pechserie
-      e) chs (ig    ks     // flechsig
-    _fe) chs        ks     // Fechser
-    dre) chs        ks     // Drechsler
-     se) chs        ks     // sechs
-     te) chs (_     ks     // Fintechs
-     we) chs        ks     // wechsle
+// "chs" is [ks] only in these stems, otherwise it is "ch" + "s"
+    L08) chs        ks     // Eidechse, sechs, wechseln, Gewächs, Büchse
+   _L09) chs        ks     // Echse, Öchsle
+      e) chse (_    ks@    // Panzerechse, -e would be removed as a suffix first
+      e) chsen      ks@n
     dei) chs (el    ks     // Deichsel
     dei) chs (l     ks
     wei) chs (el    ks     // Weichsel
-    _wi) chs        ks     // wichsen
-     _o) chs        ks     // Ochse
-     _ö) chs        ks     // Öchsle
-    _oe) chs        ks     // Oechsle
-    _bu) chs (b     ks     // Buchsbaum
-    _bu) chsen (K   ks@n   // Buchsenstecker
-    _bu) ch (sendun++ x    // Buchsendung
-     fu) chs        ks     // Fuchs
-    _lu) chs        ks     // Luchs
-     wu) chs        ks     // Wuchs
-     wu) ch (sst    k      // Nachwuchsstar
-      ü) chs        ks     // Büchse, Füchse, Auswüchse
-    // the linking "s" stays voiceless before a vowel, and is not [S] before "p"
+     te) chs (_     ks     // Fintechs
+    _te) ch (s      k      // Techszene
+     te) ch (sek    k      // Biotechsektor
+// the linking "s" stays voiceless before a vowel, and is not [S] before "p"
     rei) chs (A     Cs     // Reichsadler, Bereichsärzte
     rei) chs (p     Cs     // Reichspräsident
+    rei) chss (p    CsS    // Bereichssprecher
+  strei) ch (s      C      // Streichsaiten
+    mön) chs (A     Cs     // Mönchsorden
 
         chance     SA~s@
         chara (kt  k%ara
@@ -1025,6 +980,7 @@ formal) ie         =I@
         oo         o:
         oe         Y:
         oe (CC     W
+     h) oe (ch     Y:     // Hoechst
         ou         u:
 
         o (C%      O
@@ -1223,7 +1179,7 @@ formal) ie         =I@
         stein (_	StaIn
         st (ö      St
         st (rich   St
-  höch) st (r      st        // höchstrichterlich
+  höch) st (r      st      // höchstrichterlich
         st (ü      St
         st (uf	St
         st (uh     St
@@ -1398,7 +1354,6 @@ formal) ie         =I@
 
    rep) u (bl      u:
      s) u (ch      u:
-     w) u (chs     u:      // Wuchs
      &) uela (_    u:,e:la
      @) uerisch (_ 'u:rIS
      _) ultra (@P5 ,Ultra
@@ -1583,6 +1538,7 @@ formal) ie         =I@
    spr) äch         E:C
         ä (CC      E
         ä (sch     E
+     n) ä (chst    E:     // nächste
 
         äb (t_     E:p
         äg (t_     E:k
