@@ -1083,9 +1083,12 @@ formal) ie         =I@
 
         rangier    rA:NZ'i:r
      _) re (d      re:
-        regie (_   reZ'i:     // Regie, Filmregie
+        regie (_   reZ'i:
+     @) regie (_   reZ,i:
         regie (a   reZ'i:     // Regieassistent
         regime     reZ'i:m
+     @) regime     reZ,i:m    // Militärregime
+        regimen (_ re:g'i:m@n // medical term
         regiment   re:gi:m'Ent
         regiss (eur reZIs
         register	re:g'Ist@r
