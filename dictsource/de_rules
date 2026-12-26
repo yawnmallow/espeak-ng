@@ -33,12 +33,14 @@
 .L07 chanc charak chef_ chemi chen china chines chip_ chirurg chor_ chör chrom chron
 
 // stems with "chs" as [ks], L09 only at the start of a word
-.L08 auero de dre dä eia fe fle flä frechda fu hintera honigda iera mehra ordera rotlu se sä wa we wi wu wä ü
-.L09 la lu oe e o ö
+.L08 auero de dre dä eia fe fle flä frechda fu honigda iera mehra ordera rotlu se sä wa we wi wu wä ü
+.L09 la lu oe lei me mei tre e o ö
+// compounds with Tech
+.L10 biote cleante finte greente highte medte
 // "chs" is [ks] before these in compounds with Dachs and Flachs
-.L10 anb b f g ha he hu hö l m s
+.L11 anb b f g ha he hu hö l m s
 // words starting with "s" after Lach and Wach
-.L11 saal sack salv sam sch sein semin sit smi sold st_ sys säck säl
+.L12 saal sack salv sam sch sein semin sit smi sold st_ stund sturm stürm sys säck säl
 
 // This file is UTF-8 encoded
 
@@ -166,6 +168,7 @@ ÿ	ÿ	// y + U+0308 = U+00FF
      _) achs (el   'aks
      _) achse (_   aks@
      _) achsen     aks@n
+     _) achser (_  aks@r  // Einachser
      j) ag (d      A:k
         age (_$w_alt  'A:Z@
         age (n_$p_alt  'A:Z@
@@ -328,7 +331,7 @@ r     p) ay         EI
 // "chs" is [ks] only in these stems, otherwise it is "ch" + "s"
     L08) chs        ks     // Eidechse, wechseln, Wachs, Fuchs, Büchse
     L08) ch (sst    k      // Wachsstock, Fuchsstute, keeps "sst" for [sSt]
-   _L09) chs        ks     // Echse, Ochse, Lachsfilet
+   _L09) chs        ks     // Echse, Ochse, Lachsfilet, Leichsenring
    _L09) ch (sst    k
       A) chse (_    ks@    // Drehachse, Panzerechse, -e would be removed as a suffix first
       e) chsen      ks@n
@@ -339,20 +342,21 @@ r     p) ay         EI
     wei) chs (el    ks     // Weichsel
      te) chs (_     ks     // Fintechs
     _te) ch (s      k      // Techszene
-     te) ch (sek    k      // Biotechsektor
+    L10) ch (s      k      // Biotechsektor, Fintechszene
       a) chs (ig_   ks     // zweiachsig
     _da) chs (_$noprefix ks  // Dachs, but Vordachs
-    _da) chs (L10   ks     // Dachsbau, Dachshund
-   _fla) chs (L10   ks     // Flachsfaser, Flachsanbau
+    _da) chs (L11   ks     // Dachsbau, Dachshund
+   _fla) chs (L11   ks     // Flachsfaser, Flachsanbau
      la) chs (_     ks     // Flachs, Seelachs
+     la) chs (fil   ks     // Seelachsfilet
   L01la) ch (s_     x      // Wallachs, Gerlachs
   undla) ch (s_     x      // Gundlachs
    asla) ch (s_     x      // Haslachs
    ella) chs (_     ks     // Stremellachs
   herla) chs (_     ks     // Räucherlachs
-    _la) ch (L11+   x      // Lachsalve, lachst
+    _la) ch (L12+   x      // Lachsalve, Lachsturm
     _sa) chs (_     ks     // Sachs
-     wa) ch (L11    x      // wachsam, Wachschutz
+     wa) ch (L12    x      // wachsam, Wachschutz
      wa) ch (st     x      // aufwachst, Wachstation
      wa) chs (tafel ks
      wa) chs (tropf ks
