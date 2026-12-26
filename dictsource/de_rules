@@ -29,8 +29,8 @@
 // Minutes
 .L06 0 1 2 3 4 5
 
-// words starting with "ch" which may follow "ss"
-.L07 chanc charak chef chemi choral chron
+// "ch..." which may follow "ss" (not "s" + "sch...")
+.L07 chanc charak chef_ chemi chen china chines chip_ chirurg chor_ chör chrom chron
 
 // This file is UTF-8 encoded
 
@@ -1096,10 +1096,8 @@ formal) ie         =I@
         ss         s
         sst (@     sSt
         s (sch     s         // Arbeitsschutz
-        s (schenk++ s
-        ss (chen   s         // bisschen
-        ss (chor_  s         // Schlusschor
-        ss (L07+   s         // Abschlusschance
+     C) s (schenk  s         // Unternehmensschenkung
+        ss (L07+   s         // Küsschen, Abschlusschance
 
      _) s (cA      s    // allow _sc
      _) s (cr      s    // allow _scr

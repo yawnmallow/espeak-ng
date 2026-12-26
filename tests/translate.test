@@ -83,9 +83,9 @@ test_phon nl "Q@l'8kv#Ens@n" "gelukwensen"
 
 # German: s + sch where two words are joined
 test_phon de "_!'arbaItsS,Uts" "Arbeitsschutz"
-test_phon de "r'ECtsSr,aIbUN" "Rechtsschreibung"
-# ... but not -chen after ss, or a second word with ch
-test_phon de "b'IsC@n" "bisschen"
+test_phon de "g@S'ICtsSr,aIbUN" "Geschichtsschreibung"
+# ... but not ss + ch
+test_phon de "k'ysC@n" "Küsschen"
 test_phon de "_!'apSl,UsSA~s@" "Abschlusschance"
 
 # bug: https://github.com/nvaccess/nvda/issues/7740
