@@ -42,4 +42,8 @@ jobs:
           python3 probe/phon.py "$LIB" "$PWD/build" probe/words.txt before.tsv
           python3 probe/phon.py "$LIB" "$PWD/build" /usr/share/dict/ngerman all-before.tsv
           paste before.tsv after.tsv | awk -F'\t' '{printf "WORD %s %s | %s | %s\n", ($2==$4?"=":"*"), $1, $2, $4}'
-          paste all-before.tsv all-after.tsv | awk -F'\t' '$2!=$4{n++; if(n<=1500) printf "ALL %s | %s | %s\n", $1, $2, $4} END{print "ALLCOUNT", n+0, "of", NR}'
+          paste all-before.tsv all-after.tsv | awk -F'\t' '$2!=$4{n++; if(n<=12000) printf "ALL %s | %s | %s\n", $1, $2, $4} END{print "ALLCOUNT", n+0, "of", NR}'
+      - name: All words with the patterns
+        if: always()
+        run: |
+          grep -iE 'chs|eurin|tiell|tial|computer|initi|cchi|kolleté' all-before.tsv | awk -F'\t' '{printf "PAT %s\t%s\n", $1, $2}'
