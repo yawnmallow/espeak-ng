@@ -289,8 +289,8 @@ r     p) ay         EI
         coat (_    _^_EN
      _) code       ko:t
      _) computer(@P   kOmpj'u:t3
-     _) compu (ter    kOmpj'u:
-     @) compu (ter    kOmpj,u:   // Heimcomputer
+     _) compu (t   kOmpj'u:
+     @) compu (t   kOmpj,u:   // Heimcomputer
      _) cow        _^_EN
         crew       _^_EN
         cup        _^_EN
@@ -317,10 +317,9 @@ r     p) ay         EI
 
 
      // "chs" is [ks] only in the following word stems, otherwise it is "ch" + "s"
-     _a) chs        ks     // Achse, Achsel
-    era) chs        ks     // Hinterachse
+   dera) chs        ks     // Vorderachsantrieb
       a) chs (ig    ks     // einachsig
-      a) chse (_    ks@    // Drehachse, Hachse, Lachse
+      a) chse (_    ks@    // Achse, Lachse
       a) chsen (_   ks@n
       a) chses (_   ks@s
     _da) chs (_     ks     // Dachs, but Obdachs
@@ -343,7 +342,6 @@ r     p) ay         EI
      wa) ch (st_    x      // aufwachst
      wa) ch (stat   x
      wa) ch (stub   x
-   gewa) chs (t     ks     // gewachst
   schwa) ch (s      x      // schwachsinnig
      wä) chs        ks     // wächst, Gewächs
   schwä) ch (s      C      // schwächste
@@ -357,6 +355,8 @@ r     p) ay         EI
     dei) chs (el    ks     // Deichsel
     wei) chs (el    ks     // Weichsel
     _wi) chs        ks     // wichsen
+     wi) chse (_    ks@    // Schuhwichse
+     wi) chsen (_   ks@n
    gewi) chs        ks
      _o) chs        ks     // Ochse
       o) chse (_    ks@    // Auerochse
@@ -366,6 +366,8 @@ r     p) ay         EI
       u) chsen (_   ks@n
       u) chses (_   ks@s
     _bu) chs (b     ks     // Buchsbaum
+    _bu) chsen (K   ks@n   // Buchsenstecker
+    _bu) ch (sendu  x      // Buchsendung
      fu) chs        ks     // Fuchs
     _lu) chs        ks     // Luchs
      wu) chs        ks     // Wuchs
@@ -373,7 +375,6 @@ r     p) ay         EI
      fü) chs        ks     // Füchse
      wü) chs        ks     // Auswüchse
     rei) chs (A     Cs     // Reichsadler, Bereichsärzte
-    prä) chs (A     Cs     // Gesprächsende
 
         chance     SA~s@
         chara (kt  k%ara
@@ -1252,6 +1253,7 @@ formal) ie         =I@
         schwer     Sve:r
         screen     _^_EN
      _) sechs (P5  z'Eks
+     _) sechst (e  z'Ekst
         seku (nden ze:k'U
      _) selbst (@@P6 z'Elpst
         service (_S7 z%Ervi:s
@@ -1342,7 +1344,8 @@ formal) ie         =I@
      @) t (iell    ts      // partiell
      @) t (ial     ts      // Potential
      s) t (ial     t       // bestialisch
-   ini) t (iA      ts      // Initiative, initiieren
+   ini) t (ia      ts      // Initiative
+   ini) t (ii      ts      // initiieren
      @) tion       tsj,o:n
      @) tion (_    tsj'o:n
      _) trail      _^_EN
@@ -1402,6 +1405,7 @@ formal) ie         =I@
 
    rep) u (bl      u:
      s) u (ch      u:
+     w) u (chs     u:      // Wuchs
      &) uela (_    u:,e:la
      @) uerisch (_ 'u:rIS
      _) ultra (@P5 ,Ultra
@@ -1603,7 +1607,7 @@ formal) ie         =I@
         ö (C%      W
         ö (CC      W
         ö (sch     W
-      h) ö (chst    Y:     // höchste
+     h) ö (ch      Y:     // höchste
         öster	Y:st3r
 
 
