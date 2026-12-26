@@ -8,26 +8,38 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      PYTHONUTF8: 1
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 3
       - name: Build
         run: |
-          cmake -Bbuild -DCMAKE_BUILD_TYPE=Release -DUSE_MBROLA=OFF -DUSE_LIBSONIC=OFF -DUSE_LIBPCAUDIO=OFF > cmake.log 2>&1 || { tail -40 cmake.log; exit 1; }
+          sudo apt-get install -y -q wngerman > apt.log 2>&1 || tail -5 apt.log
+          cmake -Bbuild -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=ON -DUSE_MBROLA=OFF -DUSE_LIBSONIC=OFF -DUSE_LIBPCAUDIO=OFF > cmake.log 2>&1 || { tail -40 cmake.log; exit 1; }
           cmake --build build -j4 > build.log 2>&1 || { tail -40 build.log; exit 1; }
           cmake --build build -j4 --target data > data.log 2>&1 || { tail -40 data.log; exit 1; }
-      - name: Words after the change
-        run: sh probe/run.sh after.tsv
+          find build -name 'libespeak-ng.so*'; ls -la /usr/share/dict/ | head
+      - name: After the change
+        run: |
+          LIB=$(find "$PWD/build" -name 'libespeak-ng.so' | head -1)
+          python3 probe/phon.py "$LIB" "$PWD/build" probe/words.txt after.tsv
+          time python3 probe/phon.py "$LIB" "$PWD/build" /usr/share/dict/ngerman all-after.tsv
+          export ESPEAK_DATA_PATH="$PWD/build"
+          for w in $(cat probe/trace.txt); do echo "TRACE ##### $w"; build/src/espeak-ng -v de -q -X "$w" 2>&1 | sed 's/^/TRACE /'; done
       - name: Project tests
         run: |
           cmake --build build -j4 --target tests > tests.log 2>&1 || { tail -40 tests.log; exit 1; }
           ctest --test-dir build -j4 --output-on-failure 2>&1 | tail -60
-      - name: Words before the change
+      - name: Before the change
         if: always()
         run: |
-          mkdir old && cp dictsource/de_* old/ && git show origin/base:dictsource/de_list > old/de_list 2>/dev/null || git show HEAD~2:dictsource/de_list > old/de_list
+          git fetch -q --depth 1 origin master
+          mkdir old && cp dictsource/de_* old/
+          git show FETCH_HEAD:dictsource/de_list > old/de_list
+          git show FETCH_HEAD:dictsource/de_rules > old/de_rules
           (cd old && ESPEAK_DATA_PATH="$PWD/../build" ../build/src/espeak-ng --compile=de)
-          sh probe/run.sh before.tsv
-          echo "word | before | after | ipa after"
-          paste before.tsv after.tsv | awk -F'\t' '{printf "%s %s | %s | %s | %s\n", ($2==$5?"=":"*"), $1, $2, $5, $6}'
+          LIB=$(find "$PWD/build" -name 'libespeak-ng.so' | head -1)
+          python3 probe/phon.py "$LIB" "$PWD/build" probe/words.txt before.tsv
+          python3 probe/phon.py "$LIB" "$PWD/build" /usr/share/dict/ngerman all-before.tsv
+          paste before.tsv after.tsv | awk -F'\t' '{printf "WORD %s %s | %s | %s\n", ($2==$4?"=":"*"), $1, $2, $4}'
+          paste all-before.tsv all-after.tsv | awk -F'\t' '$2!=$4{n++; if(n<=1500) printf "ALL %s | %s | %s\n", $1, $2, $4} END{print "ALLCOUNT", n+0, "of", NR}'
