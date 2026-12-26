@@ -29,6 +29,9 @@
 // Minutes
 .L06 0 1 2 3 4 5
 
+// words starting with "ch" which may follow "ss"
+.L07 chanc charak chef chemi chron
+
 // This file is UTF-8 encoded
 
 // Normalize Unicode Latin-1 Supplement.
@@ -478,10 +481,6 @@ r     p) ay         EI
      &) estes (_S5 @st@s
 
      &) en (@      E2n       // [E2] can reduce to [@]
-     @) entiell (_ Entsj'El  // potentiell
-     @) enziell (_ Entsj'El  // potenziell
-     @) en (tial   En        // tangential
-     @) en (zial   En        // Potenzial
   //      &) er (C@       E2r
      &) el (@      E2l
      m) e (nt      E
@@ -1096,6 +1095,11 @@ formal) ie         =I@
      A) s (_       z
         ss         s
         sst (@     sSt
+        s (sch     s         // Arbeitsschutz
+        s (schenk++ s
+        ss (chen   s         // bisschen
+        ss (chor_  s         // Schlusschor
+        ss (L07+   s         // Abschlusschance
 
      _) s (cA      s    // allow _sc
      _) s (cr      s    // allow _scr
@@ -1275,14 +1279,6 @@ formal) ie         =I@
         the (era   te:
      _) tief (@P4  t'i:f
      @) tient (_   tsj'Ent
-    pa) tient      tsj'Ent    // Patientin, Patientenakte
-   quo) tient      tsj'Ent    // Quotientenregel
-     @) tiell (_   tsj'El     // partiell, but Blattstiellänge
-     @) t (ial     ts         // Potential
-     s) t (ial     t          // ostial
-   mul) t (ial     t          // multiallergen
-   ini) t (ia      ts         // Initiative
-   ini) t (ii      ts         // initiieren
      @) tion       tsj,o:n
      @) tion (_    tsj'o:n
      _) trail      _^_EN
