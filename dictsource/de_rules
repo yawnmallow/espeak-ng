@@ -266,7 +266,7 @@ r     p) ay         EI
         board      _^_EN
      _) boom       _^_EN
         bo (sh     bo:
-        bruschetta brUsk'Eta
+        bruschett  brUsk'Et
         buchstab	bu:xStA:b
      _) bundes     b'Und@s
         bücher	by:C3r
@@ -294,7 +294,8 @@ r     p) ay         EI
         cup        _^_EN
         c (y       s
      _) cyber      saIb3
-     _) ciabatta   tSab'ata
+        cappuccin  kapUtS'i:n
+        ciabatt    tSab'at
 
 
 .group ch
@@ -609,7 +610,7 @@ r     p) ay         EI
         gabe	gA:b@
      @) ght (_     _^_EN
         gleich	glaIC
-     _) gnocchi    nj'Oki
+        gnocch     nj'Ok
         graph      grAf
         graph (_   gr'A:f
         green      _^_EN
@@ -841,6 +842,8 @@ formal) ie         =I@
      _) k (ha      k
      _) k (nA      k   // allow _kn
      k) k 
+  nord) kap (_     kap       // Nordkap
+   süd) kap (_     kap
 
 //          @) keit (_S4    kaIt
 //          @) keiten (_S6  kaIt@n
@@ -1508,7 +1511,7 @@ formal) ie         =I@
      _) zurück (@P6 tsu:r'yk
      _) zusammen (@P8  tsu:z'am@n
      _) zyklo (@P5 ,tsy:klo:
-        zucchini   tsuk'i:ni
+        zucchin    tsuk'i:n
         zylin      ts%i:lIn
 
 
