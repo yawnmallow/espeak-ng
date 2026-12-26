@@ -29,6 +29,9 @@
 // Minutes
 .L06 0 1 2 3 4 5
 
+// "ch..." which may follow "ss" (not "s" + "sch...")
+.L07 chanc charak chef_ chemi chen china chines chip_ chirurg chor_ chör chrom chron
+
 // stems with "chs" as [ks], L09 only at the start of a word
 .L08 auero de dre dä eia fe fle flä frechda fu hintera honigda iera mehra ordera rotlu se sä wa we wi wu wä ü
 .L09 la lu oe e o ö
@@ -36,9 +39,6 @@
 .L10 anb b f g ha he hu hö l m s
 // words starting with "s" after Lach and Wach
 .L11 saal sack salv sam sch sein semin sit smi sold st_ sys säck säl
-
-// "ch..." which may follow "ss" (not "s" + "sch...")
-.L07 chanc charak chef_ chemi chen china chines chip_ chirurg chor_ chör chrom chron
 
 // This file is UTF-8 encoded
 
@@ -390,6 +390,9 @@ r     p) ay         EI
         ch (ör     k
         chro       kro:
     nä) chs (t     Cs
+     hö) chs (t_    Cs     // keep the ending -st, -ste in höchste
+     hö) chs (te    Cs
+    hoe) chs (t     Cs
     wa) chstu (m   kstu:
 
 
@@ -1043,7 +1046,7 @@ formal) ie         =I@
         oo         o:
         oe         Y:
         oe (CC     W
-     h) oe (ch     Y:     // Hoechst
+     h) oe (chst   Y:     // Hoechst
         ou         u:
 
         o (C%      O
@@ -1643,7 +1646,7 @@ ingenieur) wissen  v,Is@n
         ö (C%      W
         ö (CC      W
         ö (sch     W
-     h) ö (ch      Y:     // höchste
+     h) ö (chst    Y:     // höchste
         öster	Y:st3r
 
 

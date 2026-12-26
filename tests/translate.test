@@ -78,11 +78,6 @@ test_phon de "_|Erv'aks@n@" "Erwachsene"
 test_phon de "v'axzA:m" "wachsam"
 test_phon de "n'axzICt" "Nachsicht"
 
-# German: long vowel in höchste and nächste
-test_phon de "h'Y:Cst@" "höchste"
-test_phon de "h'Y:CstrICt3l,IC" "höchstrichterlich"
-test_phon de "n'E:Cst@" "nächste"
-
 # s at the end of abbreviations
 # https://github.com/espeak-ng/espeak-ng/issues/706
 test_phon en ",aIb,i:;'Em m'It 'Ib@mz m'Its ,aIb,i:;'Em ,Em,aIt'i:; ,eIp,i:;'eItS s,i:;,i:;'Es ,aIt,i:;'Eks ,aIb,i:;'Emz ,Em,aIt'i:z ,eIp,i:;'eItSIz s,i:;,i:;'EsIz ,aIt,i:;'EksIz" "ibm mit ibms mits IBM MIT APH CES ITX IBMs MIT's APHs CES's ITXs"
@@ -160,6 +155,11 @@ test_phon nl "m@vr'VU d@ vr'is" "mw. de Vries"
 # ... but not without the dot
 test_phon nl "b'EIf" "bijv"
 test_phon nl "v'EIfh,Ond@rt _!,Emv#'e:" "500 MW"
+
+# German: long vowel in höchste and nächste
+test_phon de "h'Y:Cst@" "höchste"
+test_phon de "h'Y:CstrICt3l,IC" "höchstrichterlich"
+test_phon de "n'E:Cst@" "nächste"
 
 # Swedish decimal comma
 test_phon sv "tR'e: k'Oma f'Em mIlj'u:nER" "3,5 miljoner"
