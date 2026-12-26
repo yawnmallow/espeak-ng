@@ -30,8 +30,12 @@
 .L06 0 1 2 3 4 5
 
 // stems with "chs" as [ks], L09 only at the start of a word
-.L08 de dre dä fe fle flä se sä we wi wä ü
-.L09 oe e ö
+.L08 auero de dre dä eia fe fle flä frechda fu hintera honigda iera mehra ordera rotlu se sä wa we wi wu wä ü
+.L09 la lu oe e o ö
+// "chs" is [ks] before these in compounds with Dachs and Flachs
+.L10 anb b f g ha he hu hö l m s
+// words starting with "s" after Lach and Wach
+.L11 saal sack salv sam sch sein semin sit smi sold st_ sys säck säl
 
 // This file is UTF-8 encoded
 
@@ -157,6 +161,8 @@ ÿ	ÿ	// y + U+0308 = U+00FF
         a (isier   a
      _) achs (@P4  'aks
      _) achs (el   'aks
+     _) achse (_   aks@
+     _) achsen     aks@n
      j) ag (d      A:k
         age (_$w_alt  'A:Z@
         age (n_$p_alt  'A:Z@
@@ -309,7 +315,6 @@ r     p) ay         EI
      a) ch         x
      o) ch         x
      u) ch         x
-    fu) ch (s      k
     äu) ch         C
     eu) ch         C
      C) chen (_S4  C@n
@@ -319,16 +324,44 @@ r     p) ay         EI
 
 
 // "chs" is [ks] only in these stems, otherwise it is "ch" + "s"
-    L08) chs        ks     // Eidechse, sechs, wechseln, Gewächs, Büchse
-   _L09) chs        ks     // Echse, Öchsle
-      e) chse (_    ks@    // Panzerechse, -e would be removed as a suffix first
+    L08) chs        ks     // Eidechse, wechseln, Wachs, Fuchs, Büchse
+    L08) ch (sst    k      // Wachsstock, Fuchsstute, keeps "sst" for [sSt]
+   _L09) chs        ks     // Echse, Ochse, Lachsfilet
+   _L09) ch (sst    k
+      A) chse (_    ks@    // Drehachse, Panzerechse, -e would be removed as a suffix first
       e) chsen      ks@n
+      A) chsen (_   ks@n
+     ri) chsen (_   Cs@n   // Friedrichsen
     dei) chs (el    ks     // Deichsel
     dei) chs (l     ks
     wei) chs (el    ks     // Weichsel
      te) chs (_     ks     // Fintechs
     _te) ch (s      k      // Techszene
      te) ch (sek    k      // Biotechsektor
+      a) chs (ig_   ks     // zweiachsig
+     _a) chs (e     ks     // Einachser
+    _da) chs (_$noprefix ks  // Dachs, but Vordachs
+    _da) chs (L10   ks     // Dachsbau, Dachshund
+   _fla) chs (L10   ks     // Flachsfaser, Flachsanbau
+     la) chs (_     ks     // Flachs, Seelachs
+  L01la) ch (s_     x      // Wallachs, Gerlachs
+  undla) ch (s_     x      // Gundlachs
+   asla) ch (s_     x      // Haslachs
+   ella) chs (_     ks     // Stremellachs
+  herla) chs (_     ks     // Räucherlachs
+    _la) ch (L11+   x      // Lachsalve, lachst
+    _sa) chs (_     ks     // Sachs
+     wa) ch (L11    x      // wachsam, Wachschutz
+     wa) ch (st     x      // aufwachst, Wachstation
+     wa) chs (tafel ks
+     wa) chs (tropf ks
+     wa) chs (tuch  ks
+     wa) chs (tüch  ks
+  schwa) ch (s      x      // schwachsinnig
+    _bu) chs (b     ks     // Buchsbaum
+    _bu) chs (hec   ks
+    _bu) chsen      ks@n   // Buchsenstecker
+    _bu) ch (sendun+ x     // Buchsendung
 // the linking "s" stays voiceless before a vowel, and is not [S] before "p"
     rei) chs (A     Cs     // Reichsadler, Bereichsärzte
     rei) chs (p     Cs     // Reichspräsident
@@ -1353,6 +1386,7 @@ formal) ie         =I@
 
    rep) u (bl      u:
      s) u (ch      u:
+     w) u (chs     u:      // Wuchs
      &) uela (_    u:,e:la
      @) uerisch (_ 'u:rIS
      _) ultra (@P5 ,Ultra
@@ -1563,6 +1597,7 @@ formal) ie         =I@
         ü (C%      y
         ü (CC      y
         ü (sch     y
+     w) ü (chs     y:      // Auswüchse
         ü (x       y
 
         üb (t_     y:p

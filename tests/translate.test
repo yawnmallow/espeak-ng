@@ -69,6 +69,15 @@ test_phon de "m'IlCSaUm" "Milchschaum"
 test_phon de "_!'aIdEks@" "Eidechse"
 test_phon de "v'Eks@ln" "wechseln"
 
+# German: chs is [ks] in Fuchs, Wuchs, Achse, wachsen
+test_phon de "f'Uks" "Fuchs"
+test_phon de "v'u:ks" "Wuchs"
+test_phon de "dr'e:aks@" "Drehachse"
+test_phon de "_|Erv'aks@n@" "Erwachsene"
+# ... but not where a word with s follows
+test_phon de "v'axzA:m" "wachsam"
+test_phon de "n'axzICt" "Nachsicht"
+
 # s at the end of abbreviations
 # https://github.com/espeak-ng/espeak-ng/issues/706
 test_phon en ",aIb,i:;'Em m'It 'Ib@mz m'Its ,aIb,i:;'Em ,Em,aIt'i:; ,eIp,i:;'eItS s,i:;,i:;'Es ,aIt,i:;'Eks ,aIb,i:;'Emz ,Em,aIt'i:z ,eIp,i:;'eItSIz s,i:;,i:;'EsIz ,aIt,i:;'EksIz" "ibm mit ibms mits IBM MIT APH CES ITX IBMs MIT's APHs CES's ITXs"
