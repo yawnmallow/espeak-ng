@@ -61,6 +61,18 @@ test_phon nl "r,EspEkt'iv@l@k" "respectievelijk"
 test_phon nl "p,o:lit'ik@" "politieke"
 test_phon nl "_!'Axtind@" "achttiende"
 
+# German: chs is [ks] in some stems
+test_phon de "f'Uks" "Fuchs"
+test_phon de "v'u:ks" "Wuchs"
+test_phon de "_|Erv'aks@n@" "Erwachsene"
+test_phon de "dr'e:aks@" "Drehachse"
+# ... and ch + s everywhere else
+test_phon de "r'aICstA:k" "Reichstag"
+test_phon de "m'IlCstr,A:s@" "Milchstraße"
+test_phon de "Spr'ICst" "sprichst"
+test_phon de "b'Uxz@nd,UN" "Buchsendung"
+test_phon de "v'axst" "wachst"
+
 # s at the end of abbreviations
 # https://github.com/espeak-ng/espeak-ng/issues/706
 test_phon en ",aIb,i:;'Em m'It 'Ib@mz m'Its ,aIb,i:;'Em ,Em,aIt'i:; ,eIp,i:;'eItS s,i:;,i:;'Es ,aIt,i:;'Eks ,aIb,i:;'Emz ,Em,aIt'i:z ,eIp,i:;'eItSIz s,i:;,i:;'EsIz ,aIt,i:;'EksIz" "ibm mit ibms mits IBM MIT APH CES ITX IBMs MIT's APHs CES's ITXs"
