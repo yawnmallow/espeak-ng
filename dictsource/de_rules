@@ -552,10 +552,10 @@ r     p) ay         EI
      @) eur (K     'Y:r    // Amateurfunk, Friseursalon
      @) eur (is    Y:r     // Voyeurismus, pasteurisieren
  abent) eur (in    OYr     // Abenteurin
-     @) e (urkund  @       // Sterbeurkunde
-     @) e (urlaub  @       // Badeurlaub
-     @) e (ursach  @
-     @) e (urteil  @       // Fehlbeurteilung
+     @) e (urkund+ @       // Sterbeurkunde
+     @) e (urlaub+ @       // Badeurlaub
+     @) e (ursach+ @
+     @) e (urteil+ @       // Fehlbeurteilung
         euse (_    'Y:z@
         eusen (_   'Y:z@n
   schl) eu (s      OY
