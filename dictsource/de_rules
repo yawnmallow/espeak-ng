@@ -268,6 +268,7 @@ r     p) ay         EI
         bo (sh     bo:
         buchstab	bu:xStA:b
      _) bundes     b'Und@s
+        bruschetta brUsk'Eta
         bücher	by:C3r
 
 
@@ -288,11 +289,14 @@ r     p) ay         EI
         coat (_    _^_EN
      _) code       ko:t
      _) computer(@P   kOmpj'u:t3
+     _) compu (ter    kOmpj'u:
+     @) compu (ter    kOmpj,u:   // Heimcomputer
      _) cow        _^_EN
         crew       _^_EN
         cup        _^_EN
         c (y       s
      _) cyber      saIb3
+     _) ciabatta   tSab'ata
 
 
 .group ch
@@ -304,7 +308,6 @@ r     p) ay         EI
      a) ch         x
      o) ch         x
      u) ch         x
-    fu) ch (s      k
     äu) ch         C
     eu) ch         C
      C) chen (_S4  C@n
@@ -312,8 +315,66 @@ r     p) ay         EI
      e) chen (_    C@n
      ü) chen (_    C@n
 
-        chs        ks
-     ei) chs (_	Cs
+
+     // "chs" is [ks] only in the following word stems, otherwise it is "ch" + "s"
+     _a) chs        ks     // Achse, Achsel
+    era) chs        ks     // Hinterachse
+      a) chs (ig    ks     // einachsig
+      a) chse (_    ks@    // Drehachse, Hachse, Lachse
+      a) chsen (_   ks@n
+      a) chses (_   ks@s
+    _da) chs (_     ks     // Dachs, but Obdachs
+    _da) chs (b     ks     // Dachsbau
+    _da) chs (h     ks     // Dachshund
+ frechda) chs       ks
+     la) chs (_     ks     // Lachs, Flachs
+    _la) chs        ks     // Lachsfilet
+    _la) ch (st     x      // lachst
+    _la) ch (salv   x
+   _fla) chs (b     ks     // flachsblond
+   _fla) chs (f     ks     // Flachsfaser
+    _sa) chs (_     ks     // Sachs
+     sä) chs        ks     // sächsisch
+     wa) chs        ks     // Wachs, wachsen
+     wa) ch (sam    x      // wachsam
+     wa) ch (sch    x      // Wachschutz
+     wa) ch (sein   x
+     wa) ch (sold   x
+     wa) ch (st_    x      // aufwachst
+     wa) ch (stat   x
+     wa) ch (stub   x
+   gewa) chs (t     ks     // gewachst
+  schwa) ch (s      x      // schwachsinnig
+     wä) chs        ks     // wächst, Gewächs
+  schwä) ch (s      C      // schwächste
+      e) chse (_    ks@    // Echse, Flechse
+      e) chsen (_   ks@n
+     _e) chs        ks
+    ide) chs        ks     // Eidechse
+    dre) chs        ks     // drechseln
+     se) chs        ks     // sechs
+     we) chs        ks     // Wechsel
+    dei) chs (el    ks     // Deichsel
+    wei) chs (el    ks     // Weichsel
+    _wi) chs        ks     // wichsen
+   gewi) chs        ks
+     _o) chs        ks     // Ochse
+      o) chse (_    ks@    // Auerochse
+      o) chsen (_   ks@n
+     _ö) chs        ks     // Öchsle
+      u) chse (_    ks@    // Buchse
+      u) chsen (_   ks@n
+      u) chses (_   ks@s
+    _bu) chs (b     ks     // Buchsbaum
+     fu) chs        ks     // Fuchs
+    _lu) chs        ks     // Luchs
+     wu) chs        ks     // Wuchs
+     bü) chs        ks     // Büchse
+     fü) chs        ks     // Füchse
+     wü) chs        ks     // Auswüchse
+    rei) chs (A     Cs     // Reichsadler, Bereichsärzte
+    prä) chs (A     Cs     // Gesprächsende
+
         chance     SA~s@
         chara (kt  k%ara
      _) ch (ic     S
@@ -377,6 +438,8 @@ r     p) ay         EI
         dge (_     _^_EN
      _) dia        d,i:a
      _) diver      d%i:vEr
+        dekollet   dekOlt
+        dekolleté  dekOlt'e:
      _) dort (C@P4 d'Ort
         drive      _^_EN
      _) drug       _^_EN
@@ -547,6 +610,8 @@ r     p) ay         EI
     @@) eum (_     =e:Um
      _) eur (op    %OYr
      @) eur (_     'Y:r
+     @) eur (in_   'Y:r    // Friseurin
+     @) eur (inn   'Y:r
         euse (_    'Y:z@
         eusen (_   'Y:z@n
   schl) eu (s      OY
@@ -608,6 +673,7 @@ r     p) ay         EI
         graph (_   gr'A:f
         green      _^_EN
         groß	gro:s
+     _) gnocchi    nj'Oki
         guide      _^_EN
         gue (_     k
      _) güte (@P4  g'y:t@
@@ -1076,6 +1142,7 @@ formal) ie         =I@
 
         rangier    rA:NZ'i:r
      _) re (d      re:
+        regiss (eur reZIs
         register	re:g'Ist@r
         reichisch	raICIS
         ressourc   rEs'Urs
@@ -1271,6 +1338,11 @@ formal) ie         =I@
         the (era   te:
      _) tief (@P4  t'i:f
      @) tient (_   tsj'Ent
+    pa) tient (in  tsj'Ent
+     @) t (iell    ts      // partiell
+     @) t (ial     ts      // Potential
+     s) t (ial     t       // bestialisch
+   ini) t (iA      ts      // Initiative, initiieren
      @) tion       tsj,o:n
      @) tion (_    tsj'o:n
      _) trail      _^_EN
@@ -1494,6 +1566,7 @@ formal) ie         =I@
      _) zigeu      tsi:g'OY
      _) zu (C@P2   ts%u:
      _) zu (ck     tsU
+        zucchini   tsuk'i:ni
      _) zu (eP2    ts%u:
      _) zu (g@     tsu:
      _) zu (gu@P2  ts%u:
@@ -1530,6 +1603,7 @@ formal) ie         =I@
         ö (C%      W
         ö (CC      W
         ö (sch     W
+      h) ö (chst    Y:     // höchste
         öster	Y:st3r
 
 
