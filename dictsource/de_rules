@@ -34,7 +34,9 @@
 
 // stems with "chs" as [ks], L09 only at the start of a word
 .L08 de dre dä fe fle flä se sä we wi wä ü
-.L09 oe e ö
+.L09 oe lei me mei tre e ö
+// compounds with Tech
+.L10 biote cleante finte greente highte medte
 
 // This file is UTF-8 encoded
 
@@ -322,7 +324,7 @@ r     p) ay         EI
 
 // "chs" is [ks] only in these stems, otherwise it is "ch" + "s"
     L08) chs        ks     // Eidechse, sechs, wechseln, Gewächs, Büchse
-   _L09) chs        ks     // Echse, Öchsle
+   _L09) chs        ks     // Echse, Öchsle, Leichsenring
       e) chse (_    ks@    // Panzerechse, -e would be removed as a suffix first
       e) chsen      ks@n
     dei) chs (el    ks     // Deichsel
@@ -330,7 +332,7 @@ r     p) ay         EI
     wei) chs (el    ks     // Weichsel
      te) chs (_     ks     // Fintechs
     _te) ch (s      k      // Techszene
-     te) ch (sek    k      // Biotechsektor
+    L10) ch (s      k      // Biotechsektor, Fintechszene
 // the linking "s" stays voiceless before a vowel, and is not [S] before "p"
     rei) chs (A     Cs     // Reichsadler, Bereichsärzte
     rei) chs (p     Cs     // Reichspräsident
