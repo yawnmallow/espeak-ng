@@ -29,6 +29,9 @@
 // Minutes
 .L06 0 1 2 3 4 5
 
+// words starting with "ch" which may follow "ss"
+.L07 chanc charak chef chemi chron
+
 // This file is UTF-8 encoded
 
 // Normalize Unicode Latin-1 Supplement.
@@ -153,6 +156,8 @@ ÿ	ÿ	// y + U+0308 = U+00FF
         a (isier   a
      _) achs (@P4  'aks
      _) achs (el   'aks
+     _) achse (_   aks@
+     _) achsen     aks@n
      j) ag (d      A:k
         age (_$w_alt  'A:Z@
         age (n_$p_alt  'A:Z@
@@ -189,6 +194,7 @@ ÿ	ÿ	// y + U+0308 = U+00FF
     @l) ar (_      'A:r
     @t) ar (_      'A:r
         a (rch_    'A:
+  schn) a (rch     a       // schnarchst
      @) at (_      'A:t
      @) atisch (_S6 'A:tIS
      @) atisieren (_S9 A:ti:z'i:r@n
@@ -266,9 +272,9 @@ r     p) ay         EI
         board      _^_EN
      _) boom       _^_EN
         bo (sh     bo:
+        bruschetta brUsk'Eta
         buchstab	bu:xStA:b
      _) bundes     b'Und@s
-        bruschetta brUsk'Eta
         bücher	by:C3r
 
 
@@ -289,8 +295,8 @@ r     p) ay         EI
         coat (_    _^_EN
      _) code       ko:t
      _) computer(@P   kOmpj'u:t3
-     _) compu (t   kOmpj'u:
-     @) compu (t   kOmpj,u:   // Heimcomputer
+     _) compu (te  kOmpj'u:
+     @) compu (te  kOmpj,u:   // Heimcomputer
      _) cow        _^_EN
         crew       _^_EN
         cup        _^_EN
@@ -316,67 +322,70 @@ r     p) ay         EI
      ü) chen (_    C@n
 
 
-     // "chs" is [ks] only in the following word stems, otherwise it is "ch" + "s"
+     // "chs" is [ks] only in the following stems (also "achs" in .group a and "sachse" in .group s),
+     // otherwise it is "ch" + "s".
+     // -e and -en are included here, or they would be removed as a suffix first
+      A) chse (_    ks@    // Drehachse, Eidechse, Buchse
+      A) chsen (_   ks@n
+      a) chs (ig    ks     // zweiachsig
+      a) ch (sign+  x      // Dachsignal
    dera) chs        ks     // Vorderachsantrieb
-      a) chs (ig    ks     // einachsig
-      a) chse (_    ks@    // Drehachse, Lachse
-      a) chsen (_   ks@n
-      a) chses (_   ks@s
-    _da) chs (_     ks     // Dachs, but Obdachs
+    _da) chs (_$noprefix ks  // Dachs, but Vordachs
     _da) chs (b     ks     // Dachsbau
     _da) chs (h     ks     // Dachshund
  frechda) chs       ks
-     la) chs (_     ks     // Lachs, Flachs
+     dä) chs        ks     // Dächsin
+     la) chs (_     ks     // Seelachs, Flachs
+    lla) ch (s_     x      // Wallachs
+    rla) ch (s_     x      // Gerlachs
+  herla) chs (_     ks     // Räucherlachs
     _la) chs        ks     // Lachsfilet
-    _la) ch (st     x      // lachst
+    _la) ch (st_    x      // lachst
+    _la) ch (sch    x
     _la) ch (salv   x
+    _la) ch (sack   x
    _fla) chs (b     ks     // flachsblond
    _fla) chs (f     ks     // Flachsfaser
+    flä) chs        ks     // flächsern
     _sa) chs (_     ks     // Sachs
      sä) chs        ks     // sächsisch
      wa) chs        ks     // Wachs, wachsen
-     wa) ch (sst    k      // Wachsstock
      wa) ch (sam    x      // wachsam
+     wa) ch (saal   x
      wa) ch (sch    x      // Wachschutz
      wa) ch (sein   x
      wa) ch (sold   x
-     wa) ch (st_    x      // aufwachst
-     wa) ch (stat   x
-     wa) ch (stub   x
+     wa) ch (sst    k      // Wachsstock
+     wa) ch (st     x      // aufwachst, Wachstation
+     wa) chs (tuch  ks
+     wa) chs (tüch  ks
   schwa) ch (s      x      // schwachsinnig
      wä) chs        ks     // wächst, Gewächs
-  schwä) ch (s      C      // schwächste
-      e) chse (_    ks@    // Echse, Flechse
-      e) chsen (_   ks@n
-     _e) chs        ks
-    ide) chs        ks     // Eidechse
-    dre) chs        ks     // drechseln
+      e) chs (e     ks     // Echse, Wechsel, drechseln
+     pe) ch (ser    C      // Pechserie
+      e) chs (ig    ks     // flechsig
+    dre) chs        ks     // Drechsler
      se) chs        ks     // sechs
-     we) chs        ks     // Wechsel
+     te) chs (_     ks     // Fintechs
+     we) chs        ks     // wechsle
     dei) chs (el    ks     // Deichsel
+    dei) chs (l     ks
     wei) chs (el    ks     // Weichsel
     _wi) chs        ks     // wichsen
-     wi) chse (_    ks@    // Schuhwichse
-     wi) chsen (_   ks@n
-   gewi) chs        ks
      _o) chs        ks     // Ochse
-      o) chse (_    ks@    // Auerochse
-      o) chsen (_   ks@n
      _ö) chs        ks     // Öchsle
-      u) chse (_    ks@    // Buchse
-      u) chsen (_   ks@n
-      u) chses (_   ks@s
+    _oe) chs        ks     // Oechsle
     _bu) chs (b     ks     // Buchsbaum
     _bu) chsen (K   ks@n   // Buchsenstecker
-    _bu) ch (sendu  x      // Buchsendung
+    _bu) ch (sendun++ x    // Buchsendung
      fu) chs        ks     // Fuchs
     _lu) chs        ks     // Luchs
      wu) chs        ks     // Wuchs
      wu) ch (sst    k      // Nachwuchsstar
-     bü) chs        ks     // Büchse
-     fü) chs        ks     // Füchse
-     wü) chs        ks     // Auswüchse
+      ü) chs        ks     // Büchse, Füchse, Auswüchse
+    // the linking "s" stays voiceless before a vowel, and is not [S] before "p"
     rei) chs (A     Cs     // Reichsadler, Bereichsärzte
+    rei) chs (p     Cs     // Reichspräsident
 
         chance     SA~s@
         chara (kt  k%ara
@@ -435,14 +444,15 @@ r     p) ay         EI
      _) de (instaP2 d%e:
      _) deme       de:mE
   trotz) dem       de:m
+        dekollet   dekOlt
+        dekolleté  dekOlt'e:
+        dekolletee dekOlt'e:
         demo (g    de:mo:
         demo (k    de:mo:
         design (_  d%IzaIn
         dge (_     _^_EN
      _) dia        d,i:a
      _) diver      d%i:vEr
-        dekollet   dekOlt
-        dekolleté  dekOlt'e:
      _) dort (C@P4 d'Ort
         drive      _^_EN
      _) drug       _^_EN
@@ -615,6 +625,7 @@ r     p) ay         EI
      @) eur (_     'Y:r
      @) eur (in_   'Y:r    // Friseurin
      @) eur (inn   'Y:r
+ abent) eur (in    OYr
         euse (_    'Y:z@
         eusen (_   'Y:z@n
   schl) eu (s      OY
@@ -672,11 +683,11 @@ r     p) ay         EI
         gabe	gA:b@
      @) ght (_     _^_EN
         gleich	glaIC
+     _) gnocchi    nj'Oki
         graph      grAf
         graph (_   gr'A:f
         green      _^_EN
         groß	gro:s
-     _) gnocchi    nj'Oki
         guide      _^_EN
         gue (_     k
      _) güte (@P4  g'y:t@
@@ -1163,7 +1174,10 @@ formal) ie         =I@
         ss         s
         sst (@     sSt
         s (sch     s         // Arbeitsschutz
+        s (schenk++ s
         ss (chen   s         // bisschen
+        ss (chor_  s         // Schlusschor
+        ss (L07+   s         // Abschlusschance
 
      _) s (cA      s    // allow _sc
      _) s (cr      s    // allow _scr
@@ -1228,6 +1242,7 @@ formal) ie         =I@
         stein (_	StaIn
         st (ö      St
         st (rich   St
+  höch) st (r      st        // höchstrichterlich
         st (ü      St
         st (uf	St
         st (uh     St
@@ -1259,7 +1274,7 @@ formal) ie         =I@
      _) sechs (P5  z'Eks
      _) sechs (teilP5 z'Eks // sechsteilig
      _) sechst (_  z'Ekst   // zu sechst
-     _) sechst (e  z'Ekst
+     _) sechst (e  z'Ekst   // sechste
         seku (nden ze:k'U
      _) selbst (@@P6 z'Elpst
         service (_S7 z%Ervi:s
@@ -1346,12 +1361,12 @@ formal) ie         =I@
         the (era   te:
      _) tief (@P4  t'i:f
      @) tient (_   tsj'Ent
-    pa) tient (in  tsj'Ent
-     @) t (iell    ts      // partiell
-     @) t (ial     ts      // Potential
-     s) t (ial     t       // bestialisch
-   ini) t (ia      ts      // Initiative
-   ini) t (ii      ts      // initiieren
+    pa) tient      tsj'Ent    // Patientin, Patientenakte
+     @) tiell      tsj'El     // partiell
+     @) t (ial     ts         // Potential
+   mul) t (iall    t          // multiallergen
+   ini) t (ia      ts         // Initiative
+   ini) t (ii      ts         // initiieren
      @) tion       tsj,o:n
      @) tion (_    tsj'o:n
      _) trail      _^_EN
@@ -1576,7 +1591,6 @@ formal) ie         =I@
      _) zigeu      tsi:g'OY
      _) zu (C@P2   ts%u:
      _) zu (ck     tsU
-        zucchini   tsuk'i:ni
      _) zu (eP2    ts%u:
      _) zu (g@     tsu:
      _) zu (gu@P2  ts%u:
@@ -1584,6 +1598,7 @@ formal) ie         =I@
      _) zurück (@P6 tsu:r'yk
      _) zusammen (@P8  tsu:z'am@n
      _) zyklo (@P5 ,tsy:klo:
+        zucchini   tsuk'i:ni
         zylin      ts%i:lIn
 
 
