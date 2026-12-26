@@ -26,6 +26,8 @@ jobs:
           time python3 probe/phon.py "$LIB" "$PWD/build" /usr/share/dict/ngerman all-after.tsv
           export ESPEAK_DATA_PATH="$PWD/build"
           for w in $(cat probe/trace.txt); do echo "TRACE ##### $w"; build/src/espeak-ng -v de -q -X "$w" 2>&1 | sed 's/^/TRACE /'; done
+      - name: Samples after the change
+        run: ESPEAK_DATA_PATH="$PWD/build" sh probe/say.sh new
       - name: Project tests
         run: |
           cmake --build build -j4 --target tests > tests.log 2>&1 || { tail -40 tests.log; exit 1; }
@@ -41,9 +43,19 @@ jobs:
           LIB=$(find "$PWD/build" -name 'libespeak-ng.so' | head -1)
           python3 probe/phon.py "$LIB" "$PWD/build" probe/words.txt before.tsv
           python3 probe/phon.py "$LIB" "$PWD/build" /usr/share/dict/ngerman all-before.tsv
+          ESPEAK_DATA_PATH="$PWD/build" sh probe/say.sh old
+          python3 probe/join.py old new samples.wav
+          sudo apt-get install -y -q lame > lame.log 2>&1 && lame --quiet -b 64 samples.wav samples.mp3
+          ls -l samples.wav samples.mp3
           paste before.tsv after.tsv | awk -F'\t' '{printf "WORD %s %s | %s | %s\n", ($2==$4?"=":"*"), $1, $2, $4}'
           paste all-before.tsv all-after.tsv | awk -F'\t' '$2!=$4{n++; if(n<=12000) printf "ALL %s | %s | %s\n", $1, $2, $4} END{print "ALLCOUNT", n+0, "of", NR}'
       - name: All words with the patterns
         if: always()
         run: |
           grep -iE 'chs|eurin|tiell|tial|computer|initi|cchi|kolleté' all-before.tsv | awk -F'\t' '{printf "PAT %s\t%s\n", $1, $2}'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: samples
+          path: samples.mp3
+          retention-days: 7
